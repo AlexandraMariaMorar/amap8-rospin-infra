@@ -1,10 +1,10 @@
 ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
 
-Team name:    <write your team name>
+Team name:    <Astralis>
 Team code:    amap8
 Members:
-  - <name, GitHub user>
-  - <name, GitHub user>
+  - <Alexandra Morar, AlexandraMariaMorar>
+  - <Alexandru Pop, AlexPop576>
 
 Apps repository:   https://github.com/AlexandraMariaMorar/amap8-rospin-apps
 Infra repository:  https://github.com/AlexandraMariaMorar/amap8-rospin-infra
@@ -18,4 +18,4 @@ Green runs:
   frontend:   https://github.com/AlexandraMariaMorar/amap8-rospin-apps/actions/runs/47193151813
 
 What did your AI agent change? (one sentence)
-  <write it here>
+  <I used Claude Code to add Milan's Farmland (Parco Agricolo Sud Milano) as a new region in the app backend and generated its Sentinel-2 sample data>
