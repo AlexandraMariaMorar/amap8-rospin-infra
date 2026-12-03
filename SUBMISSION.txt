@@ -1,0 +1,21 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    <write your team name>
+Team code:    amap8
+Members:
+  - <name, GitHub user>
+  - <name, GitHub user>
+
+Apps repository:   https://github.com/AlexandraMariaMorar/amap8-rospin-apps
+Infra repository:  https://github.com/AlexandraMariaMorar/amap8-rospin-infra
+
+Live frontend:     https://rospin-ui-amap8-dev-b44e.proudwater-58934aa5.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-amap8-dev-b44e.proudwater-58934aa5.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/AlexandraMariaMorar/amap8-rospin-infra/actions/runs/47195894758
+  backend:    https://github.com/AlexandraMariaMorar/amap8-rospin-apps/actions/runs/47204506977
+  frontend:   https://github.com/AlexandraMariaMorar/amap8-rospin-apps/actions/runs/47193151813
+
+What did your AI agent change? (one sentence)
+  <write it here>
